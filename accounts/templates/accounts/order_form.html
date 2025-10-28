@@ -1,0 +1,18 @@
+{% extends 'accounts/main.html' %} 
+{% load static %}
+{% block content %}
+
+<form action="" method="post" class="form-control">
+ 
+    {% csrf_token %}
+    {{ formset.management_form }}
+    {% for form in formset %}
+    
+    <th scope="col"> {{ form }}</th><br>
+    <hr>
+    
+    {% endfor %}
+       <input type="submit" name="submit" class="btn btn-sm btn-info">
+</form>
+
+{% endblock %}

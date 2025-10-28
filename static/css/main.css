@@ -1,0 +1,12 @@
+body{
+    background-color: #ebeff5;
+}
+#total_orders{
+    background-color: #4cb4c7;
+}
+#orders_deliverd{
+    background-color: #499c34;
+}
+#orders_pending{
+    background-color: #f1f904;
+}
